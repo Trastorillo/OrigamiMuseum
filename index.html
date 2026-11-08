@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Origami en realidad mixta</title>
+<meta name="description" content="Figuras de origami de Trastorillo en 3D, realidad mixta (Meta Quest 3) y realidad aumentada en el móvil, con los vídeos de los pasos.">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 40 32 8l8 22 18-6-20 32z' fill='%23d9534f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="cabecera">
+  <a class="marca" href="#">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 40 32 8l8 22 18-6-20 32z" fill="currentColor"/></svg>
+    <span>Origami <em>XR</em></span>
+  </a>
+  <span id="estadoXR" class="estado-xr"></span>
+</header>
+
+<main>
+  <!-- Galería -->
+  <section id="vistaGaleria">
+    <p class="intro">Elige una figura para verla en 3D, ponerla en tu habitación con las <strong>Meta Quest 3</strong> o el móvil, y seguir los pasos en vídeo.</p>
+    <div id="galeria" class="galeria" aria-live="polite"></div>
+    <p id="avisoGaleria" class="aviso" hidden></p>
+  </section>
+
+  <!-- Detalle de una figura -->
+  <section id="vistaDetalle" hidden>
+    <button id="volver" class="boton-texto">← Todas las figuras</button>
+    <h1 id="titulo"></h1>
+    <p id="descripcion" class="descripcion"></p>
+
+    <div class="detalle">
+      <div class="columna-visor">
+        <div id="visor" class="visor"></div>
+        <div class="acciones">
+          <button id="botonAR" class="boton-principal" disabled>Ver en realidad mixta</button>
+          <a id="enlaceSketchfab" class="boton-secundario" target="_blank" rel="noopener">Abrir en Sketchfab</a>
+        </div>
+        <p id="avisoAR" class="aviso"></p>
+      </div>
+
+      <div class="columna-pasos">
+        <div id="video" class="video"></div>
+        <h2>Pasos</h2>
+        <ol id="pasos" class="pasos"></ol>
+        <p id="sinPasos" class="aviso" hidden>Todavía no hay vídeos para esta figura. Pronto.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Controles en pantalla durante la RA del móvil (dom-overlay) -->
+<div id="capaAR" class="capa-ar" hidden>
+  <div class="capa-arriba">
+    <span id="capaTitulo"></span>
+    <button id="salirAR" class="boton-redondo" aria-label="Salir">✕</button>
+  </div>
+  <p id="capaAyuda" class="capa-ayuda">Apunta al suelo o a una mesa y toca para colocar la figura.</p>
+  <div class="capa-abajo">
+    <button id="pasoAnt" class="boton-redondo" aria-label="Paso anterior">‹</button>
+    <span id="capaPaso"></span>
+    <button id="pasoSig" class="boton-redondo" aria-label="Paso siguiente">›</button>
+    <button id="menos" class="boton-redondo" aria-label="Más pequeño">−</button>
+    <button id="mas" class="boton-redondo" aria-label="Más grande">+</button>
+    <button id="girar" class="boton-redondo" aria-label="Girar">⟳</button>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+{
+  "usuarioSketchfab": "trastorillo",
+  "leerSketchfab": true,
+  "modelos": [
+    {
+      "id": "arpia",
+      "nombre": "Arpía",
+      "autor": "Han Ji Woo",
+      "archivoSketchfab": "origami_harpy_designed_by_han_ji_woo",
+      "glb": "modelos/arpia.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/arpia.jpg"
+    },
+    {
+      "id": "ballena",
+      "nombre": "Ballena",
+      "autor": "Won Seon Seo",
+      "archivoSketchfab": "origami_whale._seo_won_seon",
+      "glb": "modelos/ballena.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/ballena.jpg"
+    },
+    {
+      "id": "barco",
+      "nombre": "Barco 1.0",
+      "autor": "Shun Kato",
+      "archivoSketchfab": "origami_ship_1.0._shun_kato",
+      "glb": "modelos/barco.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/barco.jpg"
+    },
+    {
+      "id": "boda-de-zorros",
+      "nombre": "Boda de zorros",
+      "autor": "Kyohei Katsuta",
+      "archivoSketchfab": "origami_fox_wedding",
+      "glb": "modelos/boda-de-zorros.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/boda-de-zorros.jpg"
+    },
+    {
+      "id": "buda",
+      "nombre": "Buda",
+      "autor": "Hojyo Takashi",
+      "archivoSketchfab": "origami_buddha._hojyo_takashi",
+      "glb": "modelos/buda.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/buda.jpg"
+    },
+    {
+      "id": "bulldog",
+      "nombre": "Bulldog",
+      "autor": "Jacky Chan",
+      "archivoSketchfab": "origami_bulldog._designed_by_jacky_chan",
+      "glb": "modelos/bulldog.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/bulldog.jpg"
+    },
+    {
+      "id": "buho",
+      "nombre": "Búho «Night Hunter»",
+      "autor": "Robert J. Lang",
+      "archivoSketchfab": "origami_owl._night_hunter._robert_lang",
+      "glb": "modelos/buho.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/buho.jpg"
+    },
+    {
+      "id": "caballito-de-mar",
+      "nombre": "Caballito de mar",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "seahorse_v.2._roman_diaz",
+      "glb": "modelos/caballito-de-mar.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/caballito-de-mar.jpg"
+    },
+    {
+      "id": "conejo",
+      "nombre": "Conejo",
+      "autor": "Ronald Koh",
+      "archivoSketchfab": "origami_rabbit._ronald_koh.",
+      "glb": "modelos/conejo.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/conejo.jpg"
+    },
+    {
+      "id": "craneo-de-vaca",
+      "nombre": "Cráneo de vaca",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "origami_cow_skull._roman_diaz",
+      "glb": "modelos/craneo-de-vaca.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/craneo-de-vaca.jpg"
+    },
+    {
+      "id": "cuco-bicolor",
+      "nombre": "Cuco (papel bicolor)",
+      "autor": "Robert J. Lang",
+      "archivoSketchfab": "origami_cuckoo._two_colors_paper._robert_lang.",
+      "glb": "modelos/cuco-bicolor.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/cuco-bicolor.jpg"
+    },
+    {
+      "id": "dragon",
+      "nombre": "Dragón",
+      "autor": "Meng Weining",
+      "archivoSketchfab": "origami_dragon_designed_by_meng_weining",
+      "glb": "modelos/dragon.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/dragon.jpg"
+    },
+    {
+      "id": "gorrion",
+      "nombre": "Gorrión 2.0",
+      "autor": "",
+      "archivoSketchfab": "sparrow_2.0",
+      "glb": "modelos/gorrion.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/gorrion.jpg"
+    },
+    {
+      "id": "grifo",
+      "nombre": "Grifo",
+      "autor": "",
+      "archivoSketchfab": "origami_griffin",
+      "glb": "modelos/grifo.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/grifo.jpg"
+    },
+    {
+      "id": "la-muerte",
+      "nombre": "La Muerte (Grim Reaper)",
+      "autor": "",
+      "archivoSketchfab": "origami_grim_reaper",
+      "glb": "modelos/la-muerte.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/la-muerte.jpg"
+    },
+    {
+      "id": "leon",
+      "nombre": "León",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "origami_lion._roman_diaz",
+      "glb": "modelos/leon.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/leon.jpg"
+    },
+    {
+      "id": "zorra-novia",
+      "nombre": "Novia zorro",
+      "autor": "Kyohei Katsuta",
+      "archivoSketchfab": "origami_fox_bride_colored._kyohei_katsuta",
+      "glb": "modelos/zorra-novia.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/zorra-novia.jpg"
+    },
+    {
+      "id": "zorro-novio",
+      "nombre": "Novio zorro",
+      "autor": "Kyohei Katsuta",
+      "archivoSketchfab": "origami_fox_groom._kyohei_katsuta._color",
+      "glb": "modelos/zorro-novio.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/zorro-novio.jpg"
+    },
+    {
+      "id": "panda-rojo",
+      "nombre": "Panda rojo",
+      "autor": "Kyohei Katsuta",
+      "archivoSketchfab": "red_panda_v3._katsuta",
+      "glb": "modelos/panda-rojo.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/panda-rojo.jpg"
+    },
+    {
+      "id": "pez-mariposa",
+      "nombre": "Pez mariposa 2.0",
+      "autor": "Won Seon Seo",
+      "archivoSketchfab": "origami_butterflyfish_2.0._wonseon_seo",
+      "glb": "modelos/pez-mariposa.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/pez-mariposa.jpg"
+    },
+    {
+      "id": "raton",
+      "nombre": "Ratón",
+      "autor": "Eric Joisel",
+      "archivoSketchfab": "origami_mouse._eric_joisel_design.",
+      "glb": "modelos/raton.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/raton.jpg"
+    },
+    {
+      "id": "reloj-de-cuco",
+      "nombre": "Reloj de cuco",
+      "autor": "Robert J. Lang",
+      "archivoSketchfab": "origami_cuckoo_clock._robert_lang",
+      "glb": "modelos/reloj-de-cuco.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/reloj-de-cuco.jpg"
+    },
+    {
+      "id": "toro-hereford",
+      "nombre": "Toro Hereford",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "origami_hereford._roman_diaz.",
+      "glb": "modelos/toro-hereford.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/toro-hereford.jpg"
+    },
+    {
+      "id": "unicornio",
+      "nombre": "Unicornio",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "unicorn_v1._roman_diaz.",
+      "glb": "modelos/unicornio.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/unicornio.jpg"
+    },
+    {
+      "id": "violinista",
+      "nombre": "Violinista 2.0",
+      "autor": "Hojyo Takashi",
+      "archivoSketchfab": "origami_violinist_2.0._hojyo_takashi",
+      "glb": "modelos/violinista.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/violinista.jpg"
+    },
+    {
+      "id": "violin-rojo",
+      "nombre": "Violín rojo",
+      "autor": "Gen Hagiwara",
+      "archivoSketchfab": "red_origami_violin._gen_hagiwara._final_version",
+      "glb": "modelos/violin-rojo.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/violin-rojo.jpg"
+    },
+    {
+      "id": "zorro",
+      "nombre": "Zorro",
+      "autor": "Román Díaz",
+      "archivoSketchfab": "origami_fox._roman_diaz",
+      "glb": "modelos/zorro.glb",
+      "video": "",
+      "pasos": [],
+      "miniatura": "miniaturas/zorro.jpg"
+    }
+  ]
+}
