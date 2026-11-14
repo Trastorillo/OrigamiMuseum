@@ -38,6 +38,26 @@ export async function cargarModelo(ruta, escala = 1) {
   return grupo;
 }
 
+// Libera de la memoria (GPU y RAM) los modelos cacheados que ya no se usan. Se llama al quitar figuras
+// en realidad mixta, para que seis figuras a la vez no acumulen las que se quitaron.
+export async function liberarModelos(rutasEnUso) {
+  for (const [ruta, promesa] of [...cache]) {
+    if (rutasEnUso.has(ruta)) continue;
+    cache.delete(ruta);
+    try {
+      (await promesa).traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        for (const m of mats) {
+          if (!m) continue;
+          for (const k of Object.keys(m)) if (m[k] && m[k].isTexture) m[k].dispose();
+          m.dispose();
+        }
+      });
+    } catch { /* ya estaba fallido */ }
+  }
+}
+
 export function crearLuces(escena) {
   escena.add(new THREE.HemisphereLight(0xffffff, 0x8a7f70, 1.6));
   const sol = new THREE.DirectionalLight(0xffffff, 1.8);

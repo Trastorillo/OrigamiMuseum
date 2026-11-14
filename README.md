@@ -69,17 +69,23 @@ node herramientas/optimizar.mjs original.glb modelos/grulla.glb 100000 2048
 
 Reduce la malla a unos 100.000 triángulos, pasa las texturas a WebP de 2048 px y comprime la geometría con meshopt. En una prueba, 1 millón de triángulos y 24 MB quedaron en 100.000 triángulos y 0,8 MB. Para una figura que se ve sola en la mesa, entre 50.000 y 150.000 triángulos va fluido en las Quest 3; con varias figuras a la vez, baja a 30.000–50.000 cada una.
 
+## Menú y varias figuras en realidad mixta
+
+Dentro de la realidad mixta hay un **menú flotante con todas las figuras** (con miniatura, ocho por página). Se abre con **B / Y**, o apuntando al cartel de la figura y disparando; en el móvil, con el botón ☰. Elige una figura, apunta a la mesa y colócala. Puedes tener **hasta 6 figuras a la vez** (unos 600.000 triángulos en total, que las Quest 3 mueven con soltura). Al pasar de 6 se quita la más antigua, y las figuras quitadas se descargan de la memoria. Apuntar a una figura y disparar la selecciona, y el joystick, el agarre y A/X actúan sobre la seleccionada. Cambia `MAX_FIGURAS` en `js/xr.js` si quieres otro límite.
+
 ## Controles en realidad mixta
 
 | Meta Quest 3 | Móvil | Acción |
 |---|---|---|
-| Gatillo o pellizco apuntando a mesa/suelo | Tocar la pantalla | Colocar la figura |
+| Gatillo o pellizco apuntando a mesa/suelo | Tocar la pantalla | Colocar la figura elegida |
+| B / Y | Botón ☰ | Abrir o cerrar el menú de figuras |
+| Gatillo sobre una figura | Botón 🗑 (quitar la seleccionada) | Seleccionarla |
 | Botón de agarre (y mover el mando) | — | Mover y girar la figura en la mano |
 | Agarre con los dos mandos | Botones − / + | Cambiar el tamaño |
 | Joystick izquierda/derecha | Botón ⟳ | Girar |
 | Joystick arriba/abajo | Botones − / + | Tamaño |
-| A / X | › | Paso siguiente |
-| B / Y | ‹ | Paso anterior |
+| A / X | › | Paso siguiente de la seleccionada |
+
 
 Al salir de la realidad mixta, el vídeo queda en el paso en el que estabas.
 

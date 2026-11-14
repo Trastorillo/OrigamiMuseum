@@ -275,10 +275,11 @@ async function iniciar() {
     if (!f || !f.glb) return;
     iniciarXR({
       modo: modoXR,
+      figuras,
       figura: f,
       pasoInicial: Math.max(0, pasoActual),
       alCambiarPaso: (i) => elegirPaso(i, true),
-      alTerminar: () => { if (pasoActual >= 0) mostrarVideo(f, pasoActual); },
+      alTerminar: (paso) => { if (paso !== undefined) pasoActual = paso; if (pasoActual >= 0) mostrarVideo(f, pasoActual); },
     }).catch((e) => { $('avisoAR').textContent = 'No se pudo iniciar: ' + e.message; });
   });
 
