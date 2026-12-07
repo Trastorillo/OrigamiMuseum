@@ -113,3 +113,9 @@ En el repositorio: **Settings → Pages → Source: Deploy from a branch → `ma
 - `herramientas/optimizar.mjs`: optimizador de modelos.
 
 Limitaciones: en iPhone/iPad Safari no hay WebXR, así que allí solo funciona el visor 3D y los vídeos. Los vídeos de YouTube no se pueden reproducir dentro de la realidad mixta; se ven en la página antes o después.
+
+## Apoyar el proyecto
+
+Si te ha gustado y te apetece, puedes invitarme a un café ☕. Sin compromiso, ¡gracias!
+
+[![Invítame a un café en Ko-fi](https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_a_un_caf%C3%A9-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/trastorillo)
